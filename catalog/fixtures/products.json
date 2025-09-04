@@ -1,0 +1,3092 @@
+[
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "name": "Polo bianca",
+      "description": "Polo bianca con colletto a motivo greco",
+      "price": 89.99,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/t_polo_full_white.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+      "name": "Polo bianca floreale",
+      "description": "Polo bianca con colletto a motivo floreale",
+      "price": 99.99,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/t_polo_bianca.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+      "name": "Polo grigia",
+      "description": "Polo grigia con logo ricamato",
+      "price": 79.99,
+      "stock": 18,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/t_polo_grigia.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 4,
+    "fields": {
+      "name": "Polo nera Medusa",
+      "description": "Polo nera con logo Medusa dorato",
+      "price": 109.99,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/t_polo_nera_logo.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 5,
+    "fields": {
+      "name": "T-Shirt grigia orso",
+      "description": "T-Shirt grigia con grafica di un orso",
+      "price": 34.99,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/t_grigia_orso.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 6,
+    "fields": {
+      "name": "T-Shirt nera scritte",
+      "description": "T-Shirt nera con scritte bianche",
+      "price": 59.99,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/t_nera_scritte.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 7,
+    "fields": {
+      "name": "T-Shirt rossa righe",
+      "description": "T-Shirt rossa con righe sulle maniche",
+      "price": 44.99,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/t_rossa_righe.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 8,
+    "fields": {
+      "name": "Felpa blu con cappuccio",
+      "description": "Felpa blu con cappuccio e stampa Givenchy",
+      "price": 150.00,
+      "stock": 7,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/felpa_blu.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 9,
+    "fields": {
+      "name": "Felpa nera con zip",
+      "description": "Felpa nera con zip e righe bianche sulle maniche",
+      "price": 220.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/felpa_nera_zip.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 10,
+    "fields": {
+      "name": "Felpa grigia con cappuccio",
+      "description": "Felpa grigia con cappuccio e tasca a marsupio",
+      "price": 280.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/felpa_grigia.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 11,
+    "fields": {
+      "name": "Felpa nera con cappuccio",
+      "description": "Felpa nera con cappuccio e stampa Givenchy",
+      "price": 150.00,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/felpa_nera.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 12,
+    "fields": {
+      "name": "Felpa gialla con cappuccio",
+      "description": "Felpa gialla con cappuccio e logo Balenciaga",
+      "price": 129.99,
+      "stock": 6,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/felpa_gialla.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 13,
+    "fields": {
+      "name": "Felpa nera oversize",
+      "description": "Felpa nera oversize con stampa Vetements",
+      "price": 200.00,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/felpa_nera_over.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 14,
+    "fields": {
+      "name": "Giubbotto nero bomber",
+      "description": "Giubbotto bomber nero in nylon",
+      "price": 350.00,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/giubbotto_bomber_nero.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 15,
+    "fields": {
+      "name": "Giubbotto grigio",
+      "description": "Giubbotto grigio con tasche e bottoni",
+      "price": 320.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/giubbotto_grigio.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 16,
+    "fields": {
+      "name": "Giubbotto navy",
+      "description": "Giubbotto blu navy imbottito con cappuccio",
+      "price": 380.00,
+      "stock": 7,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/giubbotto_navy.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 17,
+    "fields": {
+      "name": "Giubbotto fantasia",
+      "description": "Giubbotto bianco e nero con motivo astratto",
+      "price": 340.00,
+      "stock": 6,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/giubbotto_fantasia.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 18,
+    "fields": {
+      "name": "Giubbotto nero",
+      "description": "Giubbotto nero imbottito con cappuccio e cerniera",
+      "price": 390.00,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/giubbotto_nero.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 19,
+    "fields": {
+      "name": "Giubbotto beige",
+      "description": "Giubbotto beige con tasche a toppa e dettagli fluo",
+      "price": 370.00,
+      "stock": 5,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/giubbotto_beige.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 20,
+    "fields": {
+      "name": "Camicia a quadri",
+      "description": "Camicia a quadri rossa e blu",
+      "price": 89.99,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/camicia_scacchi.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 21,
+    "fields": {
+      "name": "Camicia blu scuro",
+      "description": "Camicia blu scuro con bottoni frontali",
+      "price": 109.99,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/camicia_navy.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 22,
+    "fields": {
+      "name": "Camicia blu scuro con tasche",
+      "description": "Camicia blu scuro con tasche a toppa sul petto",
+      "price": 99.99,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/camicia_navy_tasche.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 23,
+    "fields": {
+      "name": "Camicia bianca",
+      "description": "Camicia bianca classica con taschino",
+      "price": 85.99,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/camicia_bianca.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 24,
+    "fields": {
+      "name": "Camicia a maniche corte floreale",
+      "description": "Camicia a maniche corte a fantasia floreale e animalier",
+      "price": 119.99,
+      "stock": 7,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/camicia__colorata_mezzo.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 25,
+    "fields": {
+      "name": "Camicia a maniche corte nera",
+      "description": "Camicia a maniche corte nera con stampa floreale tono su tono",
+      "price": 95.99,
+      "stock": 11,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/camicia_nera_smanicata.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 26,
+    "fields": {
+      "name": "Camicia a maniche corte frutta",
+      "description": "Camicia a maniche corte con fantasia a frutta",
+      "price": 105.99,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/camicia_frutta.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 27,
+    "fields": {
+      "name": "Pantaloni navy strisce",
+      "description": "Pantaloni blu scuro con righe bianche sulla gamba",
+      "price": 105.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/pantaloni_navy_strisce.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 28,
+    "fields": {
+      "name": "Pantaloni rosa",
+      "description": "Pantaloni rosa a gamba larga",
+      "price": 89.99,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/pantaloni_rosa.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 29,
+    "fields": {
+      "name": "Pantaloni tuta neri",
+      "description": "Pantaloni tuta neri con tasche cargo e cerniere",
+      "price": 95.00,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/pantaloni_neri_tuta.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 30,
+    "fields": {
+      "name": "Pantaloni verdi tasche",
+      "description": "Pantaloni cargo verdi con tasche grandi laterali",
+      "price": 109.99,
+      "stock": 7,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/pantaloni_verdi_tasche.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 31,
+    "fields": {
+      "name": "Pantaloni verdi",
+      "description": "Pantaloni verdi in cotone con rinforzi sulle ginocchia",
+      "price": 85.00,
+      "stock": 11,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/pantaloni_verdi.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 32,
+    "fields": {
+      "name": "Pantaloni azzurri",
+      "description": "Pantaloni azzurri sportivi con elastico in vita",
+      "price": 99.99,
+      "stock": 14,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/pantaloni_azzurri.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 33,
+    "fields": {
+      "name": "Pantaloni navy",
+      "description": "Pantaloni blu scuro sportivi con laccetti in vita",
+      "price": 95.00,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/pantaloni_navy.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 34,
+    "fields": {
+      "name": "Jeans strappati e con vernice",
+      "description": "Jeans neri con strappi e schizzi di vernice colorata",
+      "price": 119.99,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/jeans_vernicie.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 35,
+    "fields": {
+      "name": "Jeans classici",
+      "description": "Jeans blu classici con risvolto",
+      "price": 99.99,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/jeans_classici.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 36,
+    "fields": {
+      "name": "Jeans con croci",
+      "description": "Jeans azzurri con strappi e toppe a forma di croce",
+      "price": 115.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/jeans_croci.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 37,
+    "fields": {
+      "name": "Jeans classici a palazzo",
+      "description": "Jeans a palazzo blu chiaro con dettagli laterali",
+      "price": 105.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/jeans_classici_alazzo.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 38,
+    "fields": {
+      "name": "Jeans neri strappi",
+      "description": "Jeans neri con design a strappi sulle ginocchia",
+      "price": 109.99,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/jeans_neri_strappi.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 39,
+    "fields": {
+      "name": "Jeans neri larghi",
+      "description": "Jeans larghi neri con fondo sfilacciato",
+      "price": 112.50,
+      "stock": 11,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/jeans_largi_neri.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 40,
+    "fields": {
+      "name": "Salopette jeans",
+      "description": "Salopette in denim azzurro",
+      "price": 100.00,
+      "stock": 6,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/jeans_salopette.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 41,
+    "fields": {
+      "name": "Costume aragoste",
+      "description": "Costume blu scuro con stampa di aragoste rosse",
+      "price": 35.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/costume_aragoste.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 42,
+    "fields": {
+      "name": "Costume balena",
+      "description": "Costume rosso con stampa di balene e barche a vela",
+      "price": 30.00,
+      "stock": 18,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/costume_balena.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 43,
+    "fields": {
+      "name": "Costume blu",
+      "description": "Costume blu tinta unita con logo",
+      "price": 25.00,
+      "stock": 20,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/costume_blu.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 44,
+    "fields": {
+      "name": "Costume blu scuro",
+      "description": "Costume blu scuro con scritta bianca",
+      "price": 38.00,
+      "stock": 14,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/costume_blu_scuro.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 45,
+    "fields": {
+      "name": "Costume Italia",
+      "description": "Costume nero con scritta 'ITALIA' e bandiera",
+      "price": 39.99,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/costume_italia.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 46,
+    "fields": {
+      "name": "Costume rosa",
+      "description": "Costume rosa chiaro tinta unita",
+      "price": 22.50,
+      "stock": 17,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/costume_rosa.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 47,
+    "fields": {
+      "name": "Costume tasca",
+      "description": "Costume verde oliva con tasca laterale",
+      "price": 29.99,
+      "stock": 13,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/costume_tasca.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 48,
+    "fields": {
+      "name": "Sneakers bianche alte",
+      "description": "Sneakers alte bianche con striscia verde",
+      "price": 139.99,
+      "stock": 10,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/sneakers_bianche_alte.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 49,
+    "fields": {
+      "name": "Sneakers navy",
+      "description": "Sneakers navy con strisce bianche",
+      "price": 105.00,
+      "stock": 15,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/sneakers_navy.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 50,
+    "fields": {
+      "name": "Sneakers bianche strisce",
+      "description": "Sneakers bianche con strisce rosse e blu laterali",
+      "price": 119.99,
+      "stock": 12,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/sneakers_bianche_strisce.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 51,
+    "fields": {
+      "name": "Sneakers marroni alte",
+      "description": "Sneakers alte marroni in tela",
+      "price": 125.00,
+      "stock": 8,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/sneakers_marroni_alte.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 52,
+    "fields": {
+      "name": "Sneakers avio",
+      "description": "Sneakers avio in pelle scamosciata",
+      "price": 149.99,
+      "stock": 9,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/sneakers_avio.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 53,
+    "fields": {
+      "name": "Sneakers nere e bianche",
+      "description": "Sneakers nere con dettagli e suola bianca",
+      "price": 109.99,
+      "stock": 11,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/sneakers_nere_bianche.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 54,
+    "fields": {
+      "name": "Sneakers bianche e beige",
+      "description": "Sneakers bianche e beige in pelle e camoscio",
+      "price": 169.99,
+      "stock": 7,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/sneakers_bianche_beige.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 55,
+    "fields": {
+      "name": "Mocassini frange",
+      "description": "Mocassini neri in pelle con frange",
+      "price": 179.99,
+      "stock": 8,
+      "category": "Scarpe",
+      "sub_category": "Mocassini",
+      "image": "products/mocassini_frangie.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 56,
+    "fields": {
+      "name": "Mocassini cioccolato",
+      "description": "Mocassini marrone scuro in pelle liscia",
+      "price": 149.99,
+      "stock": 10,
+      "category": "Scarpe",
+      "sub_category": "Mocassini",
+      "image": "products/mocassini_cioccolato.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 57,
+    "fields": {
+      "name": "Mocassini verde scuro",
+      "description": "Mocassini verde scuro in pelle scamosciata",
+      "price": 129.99,
+      "stock": 9,
+      "category": "Scarpe",
+      "sub_category": "Mocassini",
+      "image": "products/mocassini_verde_scuro.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 58,
+    "fields": {
+      "name": "Mocassini fibbie navy",
+      "description": "Mocassini blu navy con doppia fibbia",
+      "price": 199.99,
+      "stock": 7,
+      "category": "Scarpe",
+      "sub_category": "Mocassini",
+      "image": "products/mocassini_fibbie_navy.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 59,
+    "fields": {
+      "name": "Mocassini fibbie neri",
+      "description": "Mocassini neri in pelle con doppia fibbia",
+      "price": 189.99,
+      "stock": 6,
+      "category": "Scarpe",
+      "sub_category": "Mocassini",
+      "image": "products/mocassini_fibbie_neri.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 60,
+    "fields": {
+      "name": "Stringate nere usate",
+      "description": "Stringate nere in pelle con effetto 'usato'",
+      "price": 105.00,
+      "stock": 10,
+      "category": "Scarpe",
+      "sub_category": "Stringate",
+      "image": "products/stringate_nere_usate.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 61,
+    "fields": {
+      "name": "Stringate lucide",
+      "description": "Stringate nere lucide eleganti",
+      "price": 180.00,
+      "stock": 7,
+      "category": "Scarpe",
+      "sub_category": "Stringate",
+      "image": "products/stringate_lucide.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 62,
+    "fields": {
+      "name": "Stringate marroni",
+      "description": "Stringate marroni in pelle scamosciata",
+      "price": 115.00,
+      "stock": 9,
+      "category": "Scarpe",
+      "sub_category": "Stringate",
+      "image": "products/stringate_marroni.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 63,
+    "fields": {
+      "name": "Stringate cioccolato",
+      "description": "Stringate color cioccolato in pelle liscia",
+      "price": 155.00,
+      "stock": 11,
+      "category": "Scarpe",
+      "sub_category": "Stringate",
+      "image": "products/stringate_cioccolato.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 64,
+    "fields": {
+      "name": "Stringate marrone chiaro",
+      "description": "Stringate marrone chiaro con dettagli a buchi",
+      "price": 169.99,
+      "stock": 8,
+      "category": "Scarpe",
+      "sub_category": "Stringate",
+      "image": "products/stringate_marrone_chiaro.jpg",
+      "one_size": false,
+      "sesso": "Uomo"
+    }
+  },
+{
+    "model": "catalog.product",
+    "pk": 65,
+    "fields": {
+      "name": "Zaino nero",
+      "description": "Zaino nero classico con tasca frontale",
+      "price": 89.99,
+      "stock": 15,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/zaio_neor.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 66,
+    "fields": {
+      "name": "Zaino verde",
+      "description": "Zaino verde militare con cinghie regolabili",
+      "price": 105.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/zaino_verde.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 67,
+    "fields": {
+      "name": "Zaino nero tasche",
+      "description": "Zaino nero con molteplici tasche e cerniere",
+      "price": 119.99,
+      "stock": 9,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/zaino_nero_tasche.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 68,
+    "fields": {
+      "name": "Zaino a quadri",
+      "description": "Zaino a fantasia quadri bianchi e neri",
+      "price": 95.00,
+      "stock": 8,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/zaino_quadri.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 69,
+    "fields": {
+      "name": "Occhiali oro",
+      "description": "Occhiali da sole con montatura dorata",
+      "price": 250.00,
+      "stock": 10,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/occhiali_oro.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 70,
+    "fields": {
+      "name": "Occhiali neri",
+      "description": "Occhiali da sole neri con montatura squadrata",
+      "price": 180.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/occhiali_neri.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 71,
+    "fields": {
+      "name": "Occhiali colorati",
+      "description": "Occhiali da sole con lenti e montatura colorata",
+      "price": 190.00,
+      "stock": 8,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/occhiali_colorati.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 72,
+    "fields": {
+      "name": "Occhiali blu",
+      "description": "Occhiali da sole con lenti a specchio blu",
+      "price": 150.00,
+      "stock": 11,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/occhiali_blu.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 73,
+    "fields": {
+      "name": "Occhiali neri lunghi",
+      "description": "Occhiali da sole neri con montatura allungata",
+      "price": 220.00,
+      "stock": 9,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/occhiali_neri_lunghi.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+{
+    "model": "catalog.product",
+    "pk": 74,
+    "fields": {
+      "name": "Cappello nero",
+      "description": "Cappello nero con logo ricamato",
+      "price": 35.00,
+      "stock": 25,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/cappello_nero.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 75,
+    "fields": {
+      "name": "Cappello bianco",
+      "description": "Cappello bianco a falda larga",
+      "price": 40.00,
+      "stock": 20,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/cappello_bianco.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 76,
+    "fields": {
+      "name": "Cappello rosso",
+      "description": "Cappello rosso con logo bianco",
+      "price": 30.00,
+      "stock": 18,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/cappello_rosso.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 77,
+    "fields": {
+      "name": "Cappello nero cuciture",
+      "description": "Cappello nero con cuciture a vista",
+      "price": 45.00,
+      "stock": 22,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/cappello_nero_cuciture.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 78,
+    "fields": {
+      "name": "Cappello rosso invernale",
+      "description": "Cappello rosso invernale in lana a coste",
+      "price": 28.00,
+      "stock": 30,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/cappello_rosso_inv.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 79,
+    "fields": {
+      "name": "Orologio nero",
+      "description": "Orologio nero elegante con cinturino in pelle",
+      "price": 250.00,
+      "stock": 10,
+      "category": "Accessori",
+      "sub_category": "Orologi",
+      "image": "products/orologio_nero.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 80,
+    "fields": {
+      "name": "Orologio marrone",
+      "description": "Orologio con cinturino marrone in pelle e cassa dorata",
+      "price": 220.00,
+      "stock": 8,
+      "category": "Accessori",
+      "sub_category": "Orologi",
+      "image": "products/orologio_marrone.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 81,
+    "fields": {
+      "name": "Orologio marroncino",
+      "description": "Orologio con cinturino marrone chiaro in pelle e cassa argento",
+      "price": 190.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Orologi",
+      "image": "products/orologio_marroncino.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 82,
+    "fields": {
+      "name": "Orologio acciaio",
+      "description": "Orologio in acciaio inossidabile con quadrante nero",
+      "price": 350.00,
+      "stock": 9,
+      "category": "Accessori",
+      "sub_category": "Orologi",
+      "image": "products/orologio_acciaio.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 83,
+    "fields": {
+      "name": "Braccialetto catena",
+      "description": "Braccialetto a catena in acciaio inossidabile",
+      "price": 50.00,
+      "stock": 20,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/braccialetto_catena.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 84,
+    "fields": {
+      "name": "Collana perle",
+      "description": "Collana di perle con dettagli in metallo dorato",
+      "price": 75.00,
+      "stock": 15,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/collana_perle.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 85,
+    "fields": {
+      "name": "Orecchini croce oro",
+      "description": "Orecchini pendenti a croce in oro",
+      "price": 60.00,
+      "stock": 18,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/orecchini_croce_or.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 86,
+    "fields": {
+      "name": "Orecchini croce argento",
+      "description": "Orecchini pendenti a croce in argento",
+      "price": 55.00,
+      "stock": 22,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/orecchini_croce_ar.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 87,
+    "fields": {
+      "name": "Braccialetto argento",
+      "description": "Braccialetto in argento con incisione",
+      "price": 85.00,
+      "stock": 10,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/braccialetto_argento.jpg",
+      "one_size": true,
+      "sesso": "Uomo"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 88,
+    "fields": {
+      "name": "T-shirt bianca crop",
+      "description": "T-shirt bianca a maniche corte taglio corto",
+      "price": 35.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/d_t_bianca.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 89,
+    "fields": {
+      "name": "T-shirt grigia",
+      "description": "T-shirt grigia con collo a V",
+      "price": 28.00,
+      "stock": 20,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/d_t_grigia.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 90,
+    "fields": {
+      "name": "T-shirt navy",
+      "description": "T-shirt blu scuro con logo sul petto",
+      "price": 40.00,
+      "stock": 18,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/d_t_navy.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 91,
+    "fields": {
+      "name": "T-shirt rosa",
+      "description": "T-shirt rosa in cotone",
+      "price": 32.00,
+      "stock": 25,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/d_t_rosa.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 92,
+    "fields": {
+      "name": "Top arancione",
+      "description": "Top aderente arancione a coste",
+      "price": 25.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/d_t_top_ar.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 93,
+    "fields": {
+      "name": "Top nero",
+      "description": "Top nero senza maniche, crop top",
+      "price": 29.99,
+      "stock": 17,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/d_t_top_nero.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 94,
+    "fields": {
+      "name": "Camicia grigia",
+      "description": "Camicia grigia a maniche corte in cotone",
+      "price": 55.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/d_camicia_grigia.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 95,
+    "fields": {
+      "name": "Camicia jeans",
+      "description": "Camicia in denim blu chiaro, con taschini",
+      "price": 75.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/d_camicia_jeans.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 96,
+    "fields": {
+      "name": "Camicia navy",
+      "description": "Camicia blu scuro con bottoni",
+      "price": 60.00,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/d_camicia_navy.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 97,
+    "fields": {
+      "name": "Camicia nera",
+      "description": "Camicia nera in viscosa leggera",
+      "price": 65.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/d_camicia_nera.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 98,
+    "fields": {
+      "name": "Camicia azzurra",
+      "description": "Camicia azzurra a maniche lunghe in cotone",
+      "price": 59.99,
+      "stock": 11,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/d_camicia_azurra.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 99,
+    "fields": {
+      "name": "Felpa grigia con cappuccio",
+      "description": "Felpa grigia con cappuccio e tasca a marsupio",
+      "price": 60.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/d_felpa_grigia.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 100,
+    "fields": {
+      "name": "Felpa bianca zip",
+      "description": "Felpa bianca con cerniera e cappuccio",
+      "price": 65.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/d_felpa_bianca.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 101,
+    "fields": {
+      "name": "Felpa fucsia",
+      "description": "Felpa fucsia girocollo con logo sul petto",
+      "price": 55.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/d_felpa_fucsia.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 102,
+    "fields": {
+      "name": "Felpa nera",
+      "description": "Felpa nera con scritte bianche sulle maniche",
+      "price": 70.00,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/d_felpa_nera.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 103,
+    "fields": {
+      "name": "Felpa nera pile",
+      "description": "Felpa nera con cerniera in pile",
+      "price": 75.00,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/d_felpa_nera_p.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 104,
+    "fields": {
+      "name": "Felpa rosa",
+      "description": "Felpa rosa con cappuccio e tasca",
+      "price": 62.00,
+      "stock": 14,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/d_felpa_rosa.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 105,
+    "fields": {
+      "name": "Giubbotto nero",
+      "description": "Giubbotto nero in pelle sintetica",
+      "price": 120.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/d_giubbotto_nero.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 106,
+    "fields": {
+      "name": "Giubbotto bianco",
+      "description": "Giubbotto bianco in tessuto leggero con tasche frontali",
+      "price": 99.99,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/d_giubbotto_bianco.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 107,
+    "fields": {
+      "name": "Giubbotto pelle",
+      "description": "Giubbotto in pelle nera con cerniere e cintura in vita",
+      "price": 150.00,
+      "stock": 7,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/d_giubbotto_pelle.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 108,
+    "fields": {
+      "name": "Giubbotto bomber",
+      "description": "Giubbotto bomber nero lucido",
+      "price": 130.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/d_giubbotto_bomber.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 109,
+    "fields": {
+      "name": "Giubbotto blu",
+      "description": "Giubbotto blu scuro con interno a contrasto",
+      "price": 110.00,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/d_giubbotto_blu.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 110,
+    "fields": {
+      "name": "Gonna nera lunga",
+      "description": "Gonna lunga in tessuto leggero a pieghe",
+      "price": 80.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Gonne",
+      "image": "products/d_gonna_nera.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 111,
+    "fields": {
+      "name": "Gonna pelle",
+      "description": "Minigonna nera in pelle sintetica",
+      "price": 75.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Gonne",
+      "image": "products/d_gonna_pelle.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 112,
+    "fields": {
+      "name": "Gonna fiori",
+      "description": "Gonna corta in tessuto fantasia a fiori",
+      "price": 65.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Gonne",
+      "image": "products/d_gonna_fiori.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 113,
+    "fields": {
+      "name": "Gonna verde",
+      "description": "Gonna midi in raso verde con spacco laterale",
+      "price": 90.00,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Gonne",
+      "image": "products/d_gonna_verde.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 114,
+    "fields": {
+      "name": "Jeans a palazzo",
+      "description": "Jeans a palazzo in denim chiaro, a vita alta",
+      "price": 95.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/d_jeans_palazzo.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 115,
+    "fields": {
+      "name": "Jeans neri strappati",
+      "description": "Jeans neri skinny con strappi sulle ginocchia",
+      "price": 89.99,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/d_jeans_neri.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 116,
+    "fields": {
+      "name": "Jeans classici",
+      "description": "Jeans blu classici a vita media",
+      "price": 79.99,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/d_jeans_classici.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 117,
+    "fields": {
+      "name": "Jeans grigi",
+      "description": "Jeans grigi a sigaretta",
+      "price": 85.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/d_jeans_grigi.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 118,
+    "fields": {
+      "name": "Jeans beige",
+      "description": "Jeans beige a vita alta con vestibilità morbida",
+      "price": 99.00,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/d_jeans_beige.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 119,
+    "fields": {
+      "name": "Costume azzurro",
+      "description": "Costume intero azzurro con cut-out",
+      "price": 45.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/d_costume_az.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 120,
+    "fields": {
+      "name": "Costume viola",
+      "description": "Costume intero viola con scollo all'americana",
+      "price": 50.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/d_costume_viola.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 121,
+    "fields": {
+      "name": "Costume nero fasce",
+      "description": "Costume nero con fasce incrociate sulla schiena",
+      "price": 55.00,
+      "stock": 8,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/d_costume_nero_fasce.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 122,
+    "fields": {
+      "name": "Costume nero",
+      "description": "Costume nero intero classico",
+      "price": 40.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/d_costume_nero.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 123,
+    "fields": {
+      "name": "Costume azzurro bikini",
+      "description": "Bikini azzurro con top a triangolo e slip a vita bassa",
+      "price": 38.00,
+      "stock": 20,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/d_costume_azzurro.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 124,
+    "fields": {
+      "name": "Sneakers bianche",
+      "description": "Sneakers bianche in pelle con dettagli a contrasto",
+      "price": 99.99,
+      "stock": 15,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/d_sneakers_bianche.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 125,
+    "fields": {
+      "name": "Sneakers nere alte",
+      "description": "Sneakers nere alte con suola spessa e lacci",
+      "price": 120.00,
+      "stock": 10,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/d_sneakers_nere_alte.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 126,
+    "fields": {
+      "name": "Sneakers cipria",
+      "description": "Sneakers color cipria in camoscio e tessuto",
+      "price": 85.00,
+      "stock": 12,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/d_sneakers_cipria.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 127,
+    "fields": {
+      "name": "Sneakers rosa",
+      "description": "Sneakers rosa con dettagli bianchi e suola in gomma",
+      "price": 90.00,
+      "stock": 18,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/d_sneakers_rosa.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 128,
+    "fields": {
+      "name": "Sneakers verdi",
+      "description": "Sneakers verdi in camoscio con suola bianca",
+      "price": 105.00,
+      "stock": 9,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/d_sneakers_verdi.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 129,
+    "fields": {
+      "name": "Tacchi rossi",
+      "description": "Tacchi a spillo rossi in pelle scamosciata",
+      "price": 120.00,
+      "stock": 8,
+      "category": "Scarpe",
+      "sub_category": "Tacchi",
+      "image": "products/d_tacchi_rossi.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 130,
+    "fields": {
+      "name": "Tacchi verdi",
+      "description": "Tacchi a blocco verdi",
+      "price": 95.00,
+      "stock": 10,
+      "category": "Scarpe",
+      "sub_category": "Tacchi",
+      "image": "products/d_tacchi_verdi.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 131,
+    "fields": {
+      "name": "Tacchi verdi e neri",
+      "description": "Tacchi con fantasia a righe verdi e nere",
+      "price": 110.00,
+      "stock": 7,
+      "category": "Scarpe",
+      "sub_category": "Tacchi",
+      "image": "products/d_tacchi_verdi_neri.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 132,
+    "fields": {
+      "name": "Tacchi argento",
+      "description": "Tacchi color argento metallizzato",
+      "price": 135.00,
+      "stock": 9,
+      "category": "Scarpe",
+      "sub_category": "Tacchi",
+      "image": "products/d_tacchi_argento.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 133,
+    "fields": {
+      "name": "Sandali oro",
+      "description": "Sandali bassi dorati con cinturino alla caviglia",
+      "price": 60.00,
+      "stock": 15,
+      "category": "Scarpe",
+      "sub_category": "Sandali",
+      "image": "products/d_sandalo_oro.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 134,
+    "fields": {
+      "name": "Sandali oro e neri",
+      "description": "Sandali neri con dettagli dorati e suola spessa",
+      "price": 75.00,
+      "stock": 10,
+      "category": "Scarpe",
+      "sub_category": "Sandali",
+      "image": "products/d_sandali_oro_neri.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 135,
+    "fields": {
+      "name": "Sandali marroni",
+      "description": "Sandali piatti in pelle marrone con fibbie",
+      "price": 65.00,
+      "stock": 12,
+      "category": "Scarpe",
+      "sub_category": "Sandali",
+      "image": "products/d_sandali_marroni.jpg",
+      "one_size": false,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 136,
+    "fields": {
+      "name": "Borsa nera",
+      "description": "Borsa a spalla nera in pelle con tracolla regolabile",
+      "price": 120.00,
+      "stock": 10,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/d_borsa_nera.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 137,
+    "fields": {
+      "name": "Borsa catena",
+      "description": "Borsa a tracolla con catena dorata",
+      "price": 95.00,
+      "stock": 8,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/d_borsa_catena.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 138,
+    "fields": {
+      "name": "Borsa rossa",
+      "description": "Borsa a mano rossa in ecopelle",
+      "price": 85.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/d_borsa_rossa.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 139,
+    "fields": {
+      "name": "Borsa paglia",
+      "description": "Borsa in paglia con manici in pelle",
+      "price": 70.00,
+      "stock": 15,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/d_borsa_paglia.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 140,
+    "fields": {
+      "name": "Borsa oro e nero",
+      "description": "Borsa a tracolla nera con dettagli dorati e chiusura a scatto",
+      "price": 150.00,
+      "stock": 9,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/d_borsa_oro_nero.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 141,
+    "fields": {
+      "name": "Occhiali grossi neri",
+      "description": "Occhiali da sole neri con montatura spessa e grande",
+      "price": 85.00,
+      "stock": 10,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/d_occhiali_grossi.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 142,
+    "fields": {
+      "name": "Occhiali neri sottili",
+      "description": "Occhiali da sole neri con montatura sottile e forma ovale",
+      "price": 75.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/d_occhiali_neri.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 143,
+    "fields": {
+      "name": "Occhiali zebra",
+      "description": "Occhiali da sole con montatura fantasia zebrata",
+      "price": 90.00,
+      "stock": 8,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/d_occhiali_zebra.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 144,
+    "fields": {
+      "name": "Occhiali arancioni",
+      "description": "Occhiali da sole con lenti arancioni e montatura sottile",
+      "price": 80.00,
+      "stock": 11,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/d_occhiali_ar.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 145,
+    "fields": {
+      "name": "Occhiali sottili",
+      "description": "Occhiali da sole con montatura sottile in metallo",
+      "price": 95.00,
+      "stock": 9,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/d_occhiali_sotili.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 146,
+    "fields": {
+      "name": "Occhiali fiore",
+      "description": "Occhiali da sole con montatura a forma di fiore",
+      "price": 110.00,
+      "stock": 7,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/d_occhiali_fiore.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 147,
+    "fields": {
+      "name": "Orologio rosa",
+      "description": "Orologio con cinturino in pelle rosa e cassa in oro rosa",
+      "price": 180.00,
+      "stock": 10,
+      "category": "Accessori",
+      "sub_category": "Orologi",
+      "image": "products/d_orologio_rosa.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 148,
+    "fields": {
+      "name": "Orologio oro",
+      "description": "Orologio in acciaio inossidabile dorato con quadrante bianco",
+      "price": 250.00,
+      "stock": 8,
+      "category": "Accessori",
+      "sub_category": "Orologi",
+      "image": "products/d_orologio_oro.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 149,
+    "fields": {
+      "name": "Orologio rosa 2",
+      "description": "Orologio con cinturino in metallo rosa e cassa circolare",
+      "price": 200.00,
+      "stock": 9,
+      "category": "Accessori",
+      "sub_category": "Orologi",
+      "image": "products/d_orologio_rosa_2.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 150,
+    "fields": {
+      "name": "Cappello nero",
+      "description": "Cappello nero in cotone con visiera curva",
+      "price": 30.00,
+      "stock": 15,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/d_cappello_nero.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 151,
+    "fields": {
+      "name": "Cappello giallo",
+      "description": "Cappello da pescatore giallo in tessuto impermeabile",
+      "price": 25.00,
+      "stock": 20,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/d_cappello_giallo.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 152,
+    "fields": {
+      "name": "Cappello rosa",
+      "description": "Cappello da baseball rosa con visiera",
+      "price": 28.00,
+      "stock": 18,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/d_cappello_rosa.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 153,
+    "fields": {
+      "name": "Cappello a falda bassa",
+      "description": "Cappello a falda bassa nero con nastro in tessuto",
+      "price": 35.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/d_cappello_basso.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 154,
+    "fields": {
+      "name": "Collana catena",
+      "description": "Collana a catena dorata con pendente",
+      "price": 45.00,
+      "stock": 15,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/d_gioiello_collana_catena.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 155,
+    "fields": {
+      "name": "Orecchini cerchio",
+      "description": "Orecchini a cerchio in metallo argentato",
+      "price": 30.00,
+      "stock": 20,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/d_gioiello_orecchino_c.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 156,
+    "fields": {
+      "name": "Collana nastro",
+      "description": "Collana con nastro nero e pendente a forma di fiore",
+      "price": 55.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/d_gioiello_collana_nastro.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 157,
+    "fields": {
+      "name": "Bracciale catena",
+      "description": "Bracciale a catena spessa in metallo dorato",
+      "price": 40.00,
+      "stock": 18,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/d_gioiello_catena.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 158,
+    "fields": {
+      "name": "Bracciale catena nero",
+      "description": "Bracciale a catena nera con dettagli argentati",
+      "price": 35.00,
+      "stock": 14,
+      "category": "Accessori",
+      "sub_category": "Gioielli",
+      "image": "products/d_gioiello_catena_nero.jpg",
+      "one_size": true,
+      "sesso": "Donna"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 159,
+    "fields": {
+      "name": "Camicia a quadri",
+      "description": "Camicia a quadri bianchi e neri in flanella",
+      "price": 30.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/b_camicia_quadri.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 160,
+    "fields": {
+      "name": "Camicia bianca",
+      "description": "Camicia bianca classica in cotone",
+      "price": 25.00,
+      "stock": 20,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/b_camicia-bianca.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 161,
+    "fields": {
+      "name": "Camicia rosa",
+      "description": "Camicia rosa a maniche lunghe con taschino",
+      "price": 28.00,
+      "stock": 18,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/b_camicia-rose.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 162,
+    "fields": {
+      "name": "Camicia a quadri nera",
+      "description": "Camicia a quadri neri e grigi",
+      "price": 32.00,
+      "stock": 14,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/b_camicia_quadi_nera.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 163,
+    "fields": {
+      "name": "Camicia a quadri rossa",
+      "description": "Camicia a quadri rossi e neri con bottoni",
+      "price": 30.00,
+      "stock": 16,
+      "category": "Abbigliamento",
+      "sub_category": "Camicie",
+      "image": "products/b_camicia_quadri_rossa.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 164,
+    "fields": {
+      "name": "T-shirt gialla",
+      "description": "T-shirt gialla in cotone con stampa",
+      "price": 20.00,
+      "stock": 18,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/b_t_giallo.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 165,
+    "fields": {
+      "name": "T-shirt gialla con scritte",
+      "description": "T-shirt gialla con stampe nere sul davanti",
+      "price": 22.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/b_t_giallo_scritte.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 166,
+    "fields": {
+      "name": "T-shirt navy",
+      "description": "T-shirt navy in cotone con logo a contrasto",
+      "price": 24.00,
+      "stock": 20,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/b_t_navy.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 167,
+    "fields": {
+      "name": "T-shirt nera",
+      "description": "T-shirt nera a maniche corte",
+      "price": 19.00,
+      "stock": 25,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/b_t_nero.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 168,
+    "fields": {
+      "name": "T-shirt verde",
+      "description": "T-shirt verde con scritte decorative",
+      "price": 21.00,
+      "stock": 22,
+      "category": "Abbigliamento",
+      "sub_category": "T-Shirt e Top",
+      "image": "products/b_t_verde.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 169,
+    "fields": {
+      "name": "Felpa bianca con cappuccio",
+      "description": "Felpa bianca con cappuccio e tasca a marsupio",
+      "price": 35.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/b_felpe_bianca.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 170,
+    "fields": {
+      "name": "Felpa grigia",
+      "description": "Felpa grigia con girocollo",
+      "price": 30.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/b_felpe_grigia.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 171,
+    "fields": {
+      "name": "Felpa navy",
+      "description": "Felpa blu navy con cappuccio",
+      "price": 38.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/b_felpe_navy.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 172,
+    "fields": {
+      "name": "Felpa nera",
+      "description": "Felpa nera con cerniera",
+      "price": 40.00,
+      "stock": 9,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/b_felpe_nera.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 173,
+    "fields": {
+      "name": "Felpa nera e rosa",
+      "description": "Felpa nera con scritte rosa e cappuccio",
+      "price": 37.00,
+      "stock": 14,
+      "category": "Abbigliamento",
+      "sub_category": "Maglie e Felpe",
+      "image": "products/b_felpe_nera_rosa.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 174,
+    "fields": {
+      "name": "Jeans classici",
+      "description": "Jeans in denim blu classici, a vita regolare",
+      "price": 45.00,
+      "stock": 18,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/b_jeans_classici.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 175,
+    "fields": {
+      "name": "Jeans neri",
+      "description": "Jeans neri a vestibilità skinny",
+      "price": 40.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/b_jeans_neri.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 176,
+    "fields": {
+      "name": "Jeans strappi",
+      "description": "Jeans in denim chiaro con strappi sulle ginocchia",
+      "price": 50.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/b_jeans_strappi.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 177,
+    "fields": {
+      "name": "Jeans corti",
+      "description": "Jeans corti in denim chiaro",
+      "price": 35.00,
+      "stock": 20,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/b_jeans_corti.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 178,
+    "fields": {
+      "name": "Jeans corti avorio",
+      "description": "Jeans corti in denim color avorio",
+      "price": 38.00,
+      "stock": 17,
+      "category": "Abbigliamento",
+      "sub_category": "Jeans e Denim",
+      "image": "products/b_jeans_corti_avorio.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 179,
+    "fields": {
+      "name": "Pantaloni neri",
+      "description": "Pantaloni neri in tessuto leggero con tasche laterali",
+      "price": 35.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/b_pant_neri.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 180,
+    "fields": {
+      "name": "Pantaloni rosa",
+      "description": "Pantaloni rosa in felpa con elastico in vita",
+      "price": 30.00,
+      "stock": 18,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/b_pant_rosa.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 181,
+    "fields": {
+      "name": "Pantaloni fucsia",
+      "description": "Pantaloni fucsia con elastico in vita e caviglie",
+      "price": 32.00,
+      "stock": 14,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/b_pant_fucsia.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 182,
+    "fields": {
+      "name": "Pantaloni verdi",
+      "description": "Pantaloni verdi a vita alta con cintura",
+      "price": 38.00,
+      "stock": 11,
+      "category": "Abbigliamento",
+      "sub_category": "Pantaloni",
+      "image": "products/b_pant_verdi.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 183,
+    "fields": {
+      "name": "Giubbotto nero",
+      "description": "Giubbotto nero in nylon con cappuccio",
+      "price": 60.00,
+      "stock": 10,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/b_giubbotti_nero.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 184,
+    "fields": {
+      "name": "Giubbotto rosa",
+      "description": "Giubbotto rosa imbottito con cerniera",
+      "price": 55.00,
+      "stock": 12,
+      "category": "Abbigliamento",
+      "sub_category": "Giubbotti",
+      "image": "products/b_giubbotti_rosa.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 185,
+    "fields": {
+      "name": "Costume arancione",
+      "description": "Costume da bagno arancione in poliestere",
+      "price": 25.00,
+      "stock": 20,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/b_costumi_arancione.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 186,
+    "fields": {
+      "name": "Costume navy",
+      "description": "Costume da bagno blu navy con tasche",
+      "price": 28.00,
+      "stock": 18,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/b_costumi_navy.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 187,
+    "fields": {
+      "name": "Costume a righe",
+      "description": "Costume da bagno a righe bianche e nere",
+      "price": 26.00,
+      "stock": 15,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/b_costumi_righe.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 188,
+    "fields": {
+      "name": "Costume rosso",
+      "description": "Costume da bagno rosso con laccetti regolabili",
+      "price": 24.00,
+      "stock": 22,
+      "category": "Abbigliamento",
+      "sub_category": "Costumi e Beachwear",
+      "image": "products/b_costumi_rosso.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 189,
+    "fields": {
+      "name": "Sneakers bianche",
+      "description": "Sneakers bianche in pelle con suola in gomma",
+      "price": 50.00,
+      "stock": 15,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/b_sneakers_bianco.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 190,
+    "fields": {
+      "name": "Sneakers nere",
+      "description": "Sneakers nere in tessuto con lacci",
+      "price": 45.00,
+      "stock": 12,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/b_sneakers_nero.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 191,
+    "fields": {
+      "name": "Sneakers rosa",
+      "description": "Sneakers rosa con dettagli bianchi e chiusura a strappo",
+      "price": 48.00,
+      "stock": 18,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/b_sneakers_rosa.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 192,
+    "fields": {
+      "name": "Sneakers rosa alte",
+      "description": "Sneakers alte rosa con lacci bianchi",
+      "price": 55.00,
+      "stock": 10,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/b_sneakers_rosa_alte.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 193,
+    "fields": {
+      "name": "Sneakers blu",
+      "description": "Sneakers blu in tela con lacci",
+      "price": 42.00,
+      "stock": 20,
+      "category": "Scarpe",
+      "sub_category": "Sneakers",
+      "image": "products/b_sneakers_blu.jpg",
+      "one_size": false,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 194,
+    "fields": {
+      "name": "Zaino blu scuro",
+      "description": "Zaino blu scuro con spallacci imbottiti",
+      "price": 35.00,
+      "stock": 15,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/b_zaini_blu_scuro.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 195,
+    "fields": {
+      "name": "Zaino navy",
+      "description": "Zaino blu navy con chiusura a cerniera",
+      "price": 32.00,
+      "stock": 18,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/b_zaini_navy.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 196,
+    "fields": {
+      "name": "Zaino rosa",
+      "description": "Zaino rosa con tasca frontale",
+      "price": 30.00,
+      "stock": 20,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/b_zaini_rosa.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 197,
+    "fields": {
+      "name": "Zaino a fiori",
+      "description": "Zaino fantasia a fiori con spallacci rosa",
+      "price": 38.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Zaini",
+      "image": "products/b_zaini_fiori.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 198,
+    "fields": {
+      "name": "Occhiali azzurri",
+      "description": "Occhiali da sole con montatura azzurra e lenti scure",
+      "price": 30.00,
+      "stock": 10,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/b_occhiali_azzurri.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 199,
+    "fields": {
+      "name": "Occhiali blu",
+      "description": "Occhiali da sole blu con montatura sportiva",
+      "price": 32.00,
+      "stock": 12,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/b_occhiali_blu.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 200,
+    "fields": {
+      "name": "Occhiali neri fini",
+      "description": "Occhiali da sole neri con montatura sottile",
+      "price": 28.00,
+      "stock": 15,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/b_occhiali_neri_fini.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 201,
+    "fields": {
+      "name": "Occhiali neri",
+      "description": "Occhiali da sole neri con lenti scure e montatura spessa",
+      "price": 35.00,
+      "stock": 9,
+      "category": "Accessori",
+      "sub_category": "Occhiali",
+      "image": "products/b_occhiali_neri.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 202,
+    "fields": {
+      "name": "Cappello nero con scritta",
+      "description": "Cappello da baseball nero con scritta bianca sul davanti",
+      "price": 25.00,
+      "stock": 15,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/b_cappelli_nero_scritta.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 203,
+    "fields": {
+      "name": "Cappello fucsia",
+      "description": "Cappello da baseball fucsia con visiera curva",
+      "price": 22.00,
+      "stock": 18,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/b_cappelli_fucsia.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 204,
+    "fields": {
+      "name": "Cappello navy",
+      "description": "Cappello da baseball blu navy con logo",
+      "price": 28.00,
+      "stock": 14,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/b_cappelli_navy.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 205,
+    "fields": {
+      "name": "Cappello rosa",
+      "description": "Cappello da pescatore rosa",
+      "price": 24.00,
+      "stock": 20,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/b_cappelli_rosa.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 206,
+    "fields": {
+      "name": "Cappello verde",
+      "description": "Cappello da baseball verde in cotone",
+      "price": 21.00,
+      "stock": 16,
+      "category": "Accessori",
+      "sub_category": "Cappelli",
+      "image": "products/b_cappelli_verde.jpg",
+      "one_size": true,
+      "sesso": "Bambino"
+    }
+  }
+]

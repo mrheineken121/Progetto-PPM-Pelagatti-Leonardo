@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <title>E-Shop PPM</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalog/sex_macro_selector.css' %}">
+</head> 
+<body>
+    <header>
+        <h1>E-Shop PPM</h1>
+        <h2>Seleziona il reparto</h2>
+        <a href="{% url 'cart' %}" class="cart-button">Carrello</a>
+    </header>
+    <main>
+        <ul>
+            <li>
+                <div class="card">
+                    <img src="{% static 'catalog/images/uomo.jpg' %}" alt="Uomo">
+                    <a href="{% url 'category' sesso='Uomo' %}">Uomo</a>
+                </div>
+            </li>
+            <li>
+                <div class="card">
+                    <img src="{% static 'catalog/images/donna.jpg' %}" alt="Donna">
+                    <a href="{% url 'category' sesso='Donna' %}">Donna</a>
+                </div>
+            </li>
+            <li>
+                <div class="card">
+                    <img src="{% static 'catalog/images/bambino.jpg' %}" alt="Bambino">
+                    <a href="{% url 'category' sesso='Bambino' %}">Bambino</a>
+                </div>
+            </li>
+        </ul>
+    </main>
+</body>
+</html>

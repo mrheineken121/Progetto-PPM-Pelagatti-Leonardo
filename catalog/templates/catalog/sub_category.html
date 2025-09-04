@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <title>Sotto-categorie</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalog/sub_selector.css' %}">
+</head>
+<body>
+    <h1>{{ macro_category }} per {{ sesso }}</h1>
+    <a href="{% url 'cart' %}" class="cart-button">Carrello</a>
+
+    <div class="sub-category"> 
+        <ul>
+        {% for cat in categories %}
+            <li>
+                <div class="card">
+                    <a href="{% url 'filtered_products' sesso=sesso macro_category=macro_category category=cat %}">{{ cat }}</a>
+                </div>
+            </li>
+        {% endfor %}
+        </ul>
+    </div>
+    <div class="back">
+        <a href="{% url 'category' sesso=sesso %}">Torna indietro</a>
+    </div>
+</body>
+</html> 

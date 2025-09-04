@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <title>{{ product.name }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalog/style.css' %}">
+</head>
+<body>
+    <h1>{{ product.name }}</h1>
+    <a href="{% url 'filtered_products' sesso=sesso macro_category=macro_category category=category %}" class="back-home-button">Indietro</a>
+    <a href="{% url 'cart' %}" class="cart-button">Carrello</a>
+
+    <div class="product-detail-container">
+        <div class="product-image">
+            <img src="{{ product.image.url }}" alt="{{ product.name }}">
+        </div>
+        <div class="product-details">
+            <p class="description"><strong>Descrizione:</strong> {{ product.description }}</p>
+            <p class="price"><strong>Prezzo:</strong> €{{ product.price }}</p>
+            <p class="category"><strong>Categoria:</strong> {{ product.category }}</p>
+            <p class="stock"><strong>Disponibilità:</strong> {{ product.stock }} pezzi</p>
+
+            <div class="product-add">
+                {% if not product.one_size %}
+                    <p class="size"><strong>Seleziona la taglia:</strong></p>
+                    <div class="size-selector">
+                        {% for size in sizes %}
+                            <a href="{% url 'add_to_cart' product.pk %}?size={{ size }}" class="add-to-cart-button">{{ size }}</a>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <a href="{% url 'add_to_cart' product.pk %}" class="add-to-cart-button">Aggiungi al carrello</a>
+                {% endif %}
+
+                {% if added %}
+                    <p class="success-message">Prodotto aggiunto al carrello!</p>
+                {% endif %}
+
+                <div class="similar-button-container">
+                    <a href="{% url 'similar_products' sesso=sesso macro_category=macro_category category=category pk=product.pk %}" class="similar-button">
+                    Vedi oggetti simili
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <title>Carrello</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalog/cart.css' %}">
+</head>
+<body>
+    <h1>Carrello</h1>
+ 
+    {% if products %}
+        <ul>
+            {% for product in products %}
+                <li class="cart-item">
+                    <strong class="product-name">{{ product.name }}</strong>
+                    <strong class="product-price">€{{ product.price }} x{{ product.qty }} = €{{ product.subtotal }} Taglia: {{ product.size }}</strong>
+                    <div class="product-button">
+                        <a href="{% url 'update_cart' product.pk %}?size={{ product.size }}" class="add-to-cart-button">Aggiungi</a>
+                        <a href="{% url 'remove_from_cart' product.pk %}?size={{ product.size }}" class="remove-button">Rimuovi</a>
+                    </div>
+                </li>
+            {% endfor %}
+        </ul>
+
+        <p><strong>Totale:</strong> €{{ total }}</p>
+        <div class="continue-shopping">
+            <a href="{% url 'filtered_products' sesso=sesso macro_category=macro_category category=category %}" class="home-button">Continua lo shopping</a>
+        </div>
+    {% else %}
+        <p>Il carrello è vuoto.</p>
+        <div class="empty-cart">
+            <a href="{% url 'home' %}" class="home-button">Continua lo shopping</a>
+        </div>
+    {% endif %}
+</body>
+</html>

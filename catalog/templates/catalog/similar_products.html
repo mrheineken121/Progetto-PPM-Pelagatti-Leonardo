@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Oggetti simili a {{ product.name }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalog/style.css' %}">
+</head>
+<body>
+    <h1>Articoli simili a “{{ product.name }}”</h1>
+    <a href="{% url 'cart' %}" class="cart-button">Carrello</a>
+
+    <form method="get" class="filter-bar">
+        <label for="sesso"><strong>Sesso:</strong></label>
+        <select name="sesso" id="sesso">
+            <option value="">Tutti</option>
+            {% for s in sesso_dis %}
+                <option value="{{ s }}" {% if filter_sesso == s %}selected{% endif %}>{{ s }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="categoria"><strong>Categoria:</strong></label>
+        <select name="categoria" id="categoria">
+            <option value="">Tutte</option>
+            {% for cat in categorie %}
+                <option value="{{ cat }}" {% if filter_categoria == cat %}selected{% endif %}>{{ cat }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="max_price"><strong>Prezzo massimo:</strong></label>
+        <input type="number" step="0.01" name="max_price" id="max_price" value="{{ max_price }}">
+
+        <button type="submit" class="filter-button">Applica</button>
+    </form>
+
+    <div class="products-container">
+        {% for p in similar_products %} 
+            <div class="product-card">
+                <a href="{% url 'product_detail' sesso=p.sesso macro_category=p.category category=p.sub_category pk=p.pk %}">
+                    <img src="{{ p.image.url }}" alt="{{ p.name }}" loading="lazy">
+                    <h2>{{ p.name }}</h2>
+                </a>
+                <p class="price">€{{ p.price }}</p>
+            </div>
+        {% empty %}
+            <p>Nessun prodotto simile trovato.</p>
+        {% endfor %}
+    </div>
+    <div class="pagination">
+    {% if similar_products.has_previous %}
+        <a href="?page={{ similar_products.previous_page_number }}{% if filter_sesso %}&sesso={{ filter_sesso }}{% endif %}{% if filter_categoria %}&categoria={{ filter_categoria }}{% endif %}{% if max_price %}&max_price={{ max_price }}{% endif %}">« Precedente</a>
+    {% endif %}
+
+    <span>Pagina {{ similar_products.number }} di {{ similar_products.paginator.num_pages }}</span>
+
+    {% if similar_products.has_next %}
+        <a href="?page={{ similar_products.next_page_number }}{% if filter_sesso %}&sesso={{ filter_sesso }}{% endif %}{% if filter_categoria %}&categoria={{ filter_categoria }}{% endif %}{% if max_price %}&max_price={{ max_price }}{% endif %}">Successiva »</a>
+    {% endif %}
+    </div>
+    <p><a href="{% url 'product_detail' sesso=sesso macro_category=macro_category category=category pk=product.pk %}" class="back-home-button">Torna al prodotto</a></p>
+</body>
+</html>

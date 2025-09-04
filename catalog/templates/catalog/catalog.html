@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <title>eShop</title> 
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalog/style.css' %}">
+</head>
+<body>
+    <h1>Catalogo Prodotti</h1>
+    <a href="{% url 'cart' %}" class="cart-button">Carrello</a>
+
+    <form method="get" class="filter-bar">
+        <a href="?max_price=10" class="filter-button">Max 10€</a>
+        <a href="?max_price=20" class="filter-button">Max 20€</a>
+        <a href="?max_price=50" class="filter-button">Max 50€</a>
+        <input type="number" step="0.01" name="max_price" placeholder="Prezzo massimo" value="{{ max_price }}">
+        <button type="submit">Filtra</button>
+    </form>
+    <div class="products-container">
+        {% for product in products %}
+            <div class="product-card">
+                <a href="{% url 'product_detail' sesso=sesso macro_category=macro_category category=categoria pk=product.pk %}">
+                    <img src="{{ product.image.url }}" alt="{{ product.name }}">
+                    <h2>{{ product.name }}</h2>
+                </a>
+            </div>
+        {% endfor %}
+    </div>
+    <div class="pagination">
+    {% if products.has_previous %}
+        <a href="?page={{ products.previous_page_number }}{% if max_price %}&max_price={{ max_price }}{% endif %}">« Precedente</a>
+    {% endif %}
+
+    <span>Pagina {{ products.number }} di {{ products.paginator.num_pages }}</span>
+
+    {% if products.has_next %}
+        <a href="?page={{ products.next_page_number }}{% if max_price %}&max_price={{ max_price }}{% endif %}">Successiva »</a>
+    {% endif %}
+    </div>
+<div>
+   <a href="{% url 'subcategory' sesso=sesso macro_category=macro_category %}">Torna indietro</a>
+</div>
+</body>

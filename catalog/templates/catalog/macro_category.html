@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <title>Seleziona Categoria</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalog/sex_macro_selector.css' %}">
+</head> 
+<body>
+    <h1>Categoria per {{ sesso }}</h1>
+    <a href="{% url 'cart' %}" class="cart-button">Carrello</a>
+
+    <ul>
+        <li>
+            <div class="card">
+                <img 
+                  src="{% static 'catalog/images/' %}{% if sesso == 'Uomo' %}abb_uomo.jpg{% elif sesso == 'Donna' %}abb_donna.jpg{% else %}abb_bambino.jpg{% endif %}" 
+                  alt="Abbigliamento {{ sesso }}">
+                <a href="{% url 'subcategory' sesso=sesso macro_category='Abbigliamento' %}" class="card-button">Abbigliamento</a>
+            </div>
+        </li>
+        <li>
+            <div class="card">
+                <img 
+                  src="{% static 'catalog/images/' %}{% if sesso == 'Uomo' %}scarpe_uomo.jpg{% elif sesso == 'Donna' %}scarpe_donna.jpg{% else %}scarpe_bambino.jpg{% endif %}" 
+                  alt="Scarpe {{ sesso }}">
+                <a href="{% url 'subcategory' sesso=sesso macro_category='Scarpe' %}" class="card-button">Scarpe</a>
+            </div>
+        </li>
+        <li>
+            <div class="card">
+                <img 
+                  src="{% static 'catalog/images/' %}{% if sesso == 'Uomo' %}acc_uomo.jpg{% elif sesso == 'Donna' %}acc_donna.jpg{% else %}acc_bambino.jpg{% endif %}" 
+                  alt="Accessori {{ sesso }}">
+                <a href="{% url 'subcategory' sesso=sesso macro_category='Accessori' %}" class="card-button">Accessori</a>
+            </div>
+        </li>
+    </ul>
+    <div class="back">
+        <a href="{% url 'home' %}">Torna indietro</a>
+    </div>
+</body>
+</html>
