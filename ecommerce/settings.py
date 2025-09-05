@@ -140,7 +140,7 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 MEDIA_URL = '/media/'
 #MEDIA_ROOT = BASE_DIR / 'media'
-MEDIA_ROOT = os.path.join("/opt/render/media")
+MEDIA_ROOT = Path("/opt/render/media")
 
 #CHROMA_PATH = BASE_DIR / "chroma_data"
 CHROMA_PATH = os.getenv("CHROMA_PERSIST_DIR", BASE_DIR / "chroma_data")
