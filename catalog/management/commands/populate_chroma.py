@@ -1,3 +1,4 @@
+import os
 import chromadb
 from django.core.management.base import BaseCommand
 from catalog.model_utils import extract_embedding
@@ -21,7 +22,8 @@ class Command(BaseCommand):
             # Calcolo embedding se manca
             if not prod.embedding:
                 print(f"Prod.{prod.pk} senza embedding, lo calcolo")
-                emb = extract_embedding(prod.image.path)
+                image_full_path = os.path.join(settings.MEDIA_ROOT, os.path.basename(prod.image.name))
+                emb = extract_embedding(image_full_path)
                 prod.embedding = emb
                 prod.save(update_fields=['embedding'])
                 print(f"Embedding per {prod.pk}")
