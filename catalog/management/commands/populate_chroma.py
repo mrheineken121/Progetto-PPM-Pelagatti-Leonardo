@@ -22,7 +22,7 @@ class Command(BaseCommand):
             # Calcolo embedding se manca
             if not prod.embedding:
                 print(f"Prod.{prod.pk} senza embedding, lo calcolo")
-                image_full_path = os.path.join(settings.MEDIA_ROOT, os.path.basename(prod.image.name))
+                image_full_path = os.path.join(settings.MEDIA_ROOT, prod.image.name)
                 emb = extract_embedding(image_full_path)
                 prod.embedding = emb
                 prod.save(update_fields=['embedding'])
