@@ -16,15 +16,13 @@ class Command(BaseCommand):
         collection = client.get_or_create_collection(name="products")
 
         print(f"Totale prodotti: {Product.objects.count()}")
-
-        image_full_path = os.path.join(settings.MEDIA_ROOT, os.path.basename(prod.image.name))
        
         for prod in Product.objects.all():
             print(f"Processing prod.{prod.pk} {prod.name}")
             # Calcolo embedding se manca
             if not prod.embedding:
                 print(f"Prod.{prod.pk} senza embedding, lo calcolo")
-                emb = extract_embedding(image_full_path)
+                emb = extract_embedding(os.path.join(settings.MEDIA_ROOT, os.path.basename(prod.image.name)))
                 prod.embedding = emb
                 prod.save(update_fields=['embedding'])
                 print(f"Embedding per {prod.pk}")
