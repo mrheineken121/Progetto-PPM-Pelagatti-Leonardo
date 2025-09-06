@@ -9,6 +9,7 @@ from django.conf import settings
 
 class Command(BaseCommand):
     help = 'Indicizza tutti i prodotti in ChromaDB'
+
     def handle(self, *args, **kwargs):
         client = chromadb.PersistentClient(path=str(settings.CHROMA_PATH))
         collection = client.get_or_create_collection(name="products")
