@@ -1,4 +1,3 @@
-import os
 import chromadb
 from django.core.management.base import BaseCommand
 from catalog.model_utils import extract_embedding
@@ -10,7 +9,6 @@ from django.conf import settings
 
 class Command(BaseCommand):
     help = 'Indicizza tutti i prodotti in ChromaDB'
-
     def handle(self, *args, **kwargs):
         client = chromadb.PersistentClient(path=str(settings.CHROMA_PATH))
         collection = client.get_or_create_collection(name="products")
@@ -22,8 +20,7 @@ class Command(BaseCommand):
             # Calcolo embedding se manca
             if not prod.embedding:
                 print(f"Prod.{prod.pk} senza embedding, lo calcolo")
-                image_full_path = os.path.join(settings.MEDIA_ROOT, prod.image.name)
-                emb = extract_embedding(image_full_path)
+                emb = extract_embedding(prod.image.path)
                 prod.embedding = emb
                 prod.save(update_fields=['embedding'])
                 print(f"Embedding per {prod.pk}")
