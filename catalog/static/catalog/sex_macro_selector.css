@@ -105,13 +105,13 @@ ul li {
 
 @media (max-width: 768px) {
     ul {
-        flex-direction: column;
-        gap: 25px;
+        flex-direction: column;  
+        gap: 20px;               
+        align-items: center;     
     }
 
     ul li {
-        max-width: 100%;
-        flex: none;
+        max-width: 90%;  
     }
 
     .card a {
