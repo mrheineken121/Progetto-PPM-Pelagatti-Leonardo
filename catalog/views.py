@@ -139,7 +139,7 @@ def similar_products_view(request, sesso, macro_category, category, pk):
         n_results=total_products,
     )
 
-    max_distance = 0.35  
+    max_distance = 0.34  
     
     retrieved_ids = []
     for i, pid in enumerate(results["ids"][0]):
