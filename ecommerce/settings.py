@@ -142,5 +142,5 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 #MEDIA_ROOT = '/opt/render/media'
 
-#CHROMA_PATH = BASE_DIR / "chroma_data"
-CHROMA_PATH = os.getenv("CHROMA_PERSIST_DIR", BASE_DIR / "chroma_data")
+CHROMA_PATH = BASE_DIR / "chroma_data"
+#CHROMA_PATH = os.getenv("CHROMA_PERSIST_DIR", BASE_DIR / "chroma_data")
