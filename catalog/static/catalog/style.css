@@ -111,6 +111,54 @@ a {
     color: white;
 }
 
+/* Slider somiglianza in stile filtri */
+.similarity-slider {
+    width: 180px; /* come gli input dei filtri */
+    height: 8px;
+    background-color: #e4e2e2; /* stesso colore dei pulsanti */
+    border-radius: 6px;
+    outline: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.similarity-slider:hover {
+    background-color: #d0cece;
+}
+
+/* Thumb dello slider (la leva) */
+.similarity-slider::-webkit-slider-thumb {
+    width: 22px;
+    height: 22px;
+    background-color: #333; /* stesso colore hover dei pulsanti */
+    border-radius: 50%;
+    border: 2px solid #e4e2e2; /* bordo come i pulsanti */
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.similarity-slider::-webkit-slider-thumb:hover {
+    background-color: #555;
+    transform: scale(1.1);
+}
+
+.similarity-slider::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    background-color: #333;
+    border-radius: 50%;
+    border: 2px solid #e4e2e2;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+/* Valore percentuale accanto allo slider */
+.similarity-value {
+    font-weight: 600;
+    color: #333; /* come testo dei filtri */
+    margin-left: 8px;
+}
+
 /* Scorrimento pagine*/
 .pagination {
     display: flex;

@@ -11,6 +11,15 @@
     <a href="{% url 'cart' %}" class="cart-button">Carrello</a>
 
     <form method="get" class="filter-bar">
+        
+    <label for="similarity-slider"><strong>Somiglianza:</strong> 
+        <span class="similarity-value">{{ max_distance|floatformat:2|mul:100 }}%</span>
+    </label>
+    <input type="range" id="similarity-slider" class="similarity-slider" name="max_distance" 
+           min="0" max="100" step="1" 
+           value="{{ max_distance|floatformat:2|mul:100 }}"
+           oninput="this.previousElementSibling.querySelector('.similarity-value').innerText = this.value + '%'">
+
         <label for="sesso"><strong>Sesso:</strong></label>
         <select name="sesso" id="sesso">
             <option value="">Tutti</option>
@@ -31,6 +40,7 @@
         <input type="number" step="0.01" name="max_price" id="max_price" value="{{ max_price }}">
 
         <button type="submit" class="filter-button">Applica</button>
+        <a href="{% url 'similar_products' sesso=product.sesso macro_category=product.category category=product.sub_category pk=product.pk %}" class="filter-button">Reset Filtri</a>
     </form>
 
     <div class="products-container">

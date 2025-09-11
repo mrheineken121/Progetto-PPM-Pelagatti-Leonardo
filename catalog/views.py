@@ -154,6 +154,12 @@ def similar_products_view(request, sesso, macro_category, category, pk):
     max_price = request.GET.get("max_price")
     filter_sesso = request.GET.get("sesso")
     filter_categoria = request.GET.get("categoria")
+    max_distance_percent = request.GET.get("max_distance")
+
+    if max_distance_percent is not None and max_distance_percent.isdigit():
+        max_distance = float(max_distance_percent) / 100 
+    else:
+        max_distance = 0.34 
 
     if max_price:
         similar_products = similar_products.filter(price__lte=max_price)
@@ -183,6 +189,7 @@ def similar_products_view(request, sesso, macro_category, category, pk):
         'paginator': paginator,
         "max_price": max_price,
         "categorie": categorie,
+        "max_distance" : max_distance,
         "filter_sesso": filter_sesso,
         "filter_categoria": filter_categoria,
         "sesso_dis": sesso_dis,
