@@ -130,18 +130,15 @@ def similar_products_view(request, sesso, macro_category, category, pk):
         product = Product.objects.get(sesso=sesso, category=macro_category, sub_category=category, pk=pk)
     query_vec = extract_embedding(product.image.path)
 
-    # valore di default 0.34 (34%)
+    # Valore di default della somiglianza (0.34 = 34%)
     max_distance = 0.34
 
-    # leggi da GET e prova a convertire in 0-1
+    # Leggi parametro GET per lo slider e convertilo in 0-1
     max_distance_param = request.GET.get("max_distance")
-    if max_distance_param:
-        try:
-            max_distance = float(max_distance_param) / 100
-        except ValueError:
-            max_distance = 0.34
+    if max_distance_param and max_distance_param.isdigit():
+        max_distance = float(max_distance_param) / 100
 
-    # percentuale da passare al template
+    # Percentuale da passare al template
     max_distance_percent = max_distance * 100
 
 
