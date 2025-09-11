@@ -92,6 +92,7 @@ def catalog_view(request, sesso, macro_category, category):
         'sesso': sesso,
         'macro_category': macro_category,
         'paginator': paginator,
+        'request': request,
     })
 
 # Dettaglio prodotto
@@ -193,6 +194,7 @@ def similar_products_view(request, sesso, macro_category, category, pk):
         "filter_sesso": filter_sesso,
         "filter_categoria": filter_categoria,
         "sesso_dis": sesso_dis,
+        'request': request,
     })
 
 # Carrello

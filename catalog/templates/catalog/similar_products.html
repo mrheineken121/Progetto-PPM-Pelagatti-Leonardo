@@ -40,7 +40,7 @@
         <input type="number" step="0.01" name="max_price" id="max_price" value="{{ max_price }}">
 
         <button type="submit" class="filter-button">Applica</button>
-        <a href="{% url 'similar_products' sesso=product.sesso macro_category=product.category category=product.sub_category pk=product.pk %}" class="filter-button">Reset Filtri</a>
+        <a href="{{ request.path }}" class="filter-button">Reset Filtri</a>
     </form>
 
     <div class="products-container">
