@@ -15,7 +15,7 @@
         <a href="?max_price=50" class="filter-button">Max 50€</a>
         <input type="number" step="0.01" name="max_price" placeholder="Prezzo massimo" value="{{ max_price }}">
         <button type="submit">Filtra</button>
-        <a href="{% url 'catalog' sesso=sesso macro_category=macro_category category=category %}" class="filter-button">Reset Filtri</a>
+        <a href="{% url 'filtered_products' sesso=sesso macro_category=macro_category category=category %}" class="filter-button">Reset Filtri</a>
     </form>
     <div class="products-container">
         {% for product in products %}
