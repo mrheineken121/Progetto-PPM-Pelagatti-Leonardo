@@ -16,9 +16,9 @@
         <span class="similarity-value">{{ max_distance|floatformat:2|mul:100 }}%</span>
     </label>
     <input type="range" id="similarity-slider" class="similarity-slider" name="max_distance" 
-           min="0" max="100" step="1" 
-           value="{{ max_distance|floatformat:2|mul:100 }}"
-           oninput="this.previousElementSibling.querySelector('.similarity-value').innerText = this.value + '%'">
+       min="0" max="100" step="1" 
+       value="{{ max_distance_percent|floatformat:0 }}"
+       oninput="this.previousElementSibling.querySelector('.similarity-value').innerText = this.value + '%'">
 
         <label for="sesso"><strong>Sesso:</strong></label>
         <select name="sesso" id="sesso">

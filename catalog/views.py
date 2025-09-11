@@ -151,6 +151,7 @@ def similar_products_view(request, sesso, macro_category, category, pk):
             retrieved_ids.append(int(pid))
     
     similar_products = Product.objects.filter(pk__in=retrieved_ids)
+    max_distance_percent = max_distance * 100
 
     max_price = request.GET.get("max_price")
     filter_sesso = request.GET.get("sesso")
@@ -195,6 +196,7 @@ def similar_products_view(request, sesso, macro_category, category, pk):
         "filter_categoria": filter_categoria,
         "sesso_dis": sesso_dis,
         'request': request,
+        'max_distance_percent': max_distance_percent,
     })
 
 # Carrello
